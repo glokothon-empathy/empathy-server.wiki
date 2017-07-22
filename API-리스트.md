@@ -1,5 +1,3 @@
-# API 리스트
-
 ## 아이디어
 * 추가 - POST /ideas
 * 리스트 - GET /ideas
@@ -7,7 +5,7 @@
 * 수정 - PUT /ideas
 * 삭제 - DELETE /ideas
 
-## 댓글
+## 아이디어 댓글
 * 추가 - POST /ideas/{id}/comments
 * 리스트 - GET /ideas/{id}/comments
 * 수정 - PUT /ideas/{id}/comments/{id}
@@ -18,7 +16,7 @@
 * 리스트 - 보류
 * 삭제 - DELETE /ideas/{id}/empathy/{id}
 
-## 조인한 유저
+## 아이디어에 참여할 유저
 * 추가 - POST /ideas/{id}/join
 * 리스트 - GET /ideas/{id}/join
 * 삭제 - DELETE /ideas/{id}/join
