@@ -1,22 +1,17 @@
-API
-아이디어
-    리스트 
-        GET /ideas
-    상세정보
-        GET /ideas/{id}
-    추가
-        POST /ideas
-    삭제
-        DELETE /ideas
-    수정
-        PUT /ideas
+# API 리스트
 
-댓글
-    리스트
-        GET /ideas/{id}/comments
-    추가 
+## 아이디어
+* 리스트 - GET /ideas
+* 상세정보 - GET /ideas/{id}
+* 추가 - POST /ideas
+* 삭제 - DELETE /ideas
+* 수정 - PUT /ideas
+
+## 댓글
+* 리스트 - GET /ideas/{id}/comments
+  *   추가 
         POST /ideas/{id}/comments
-    삭제 
+  *   삭제 
         DELETE /ideas/{id}/comments/{id}
     수정 
         PUT /ideas/{id}/comments/{id}
