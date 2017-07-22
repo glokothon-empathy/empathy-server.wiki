@@ -15,14 +15,14 @@
 | 삭제 | DELETE | /ideas/{idea_id}/comments/{comment_id} |
 | 리스트 | GET | /ideas/{idea_id}/comments |
 
-## 아이디어를 공감한 유저
+## 아이디어 공감
 |name|method|resource|
 |:---|:---|:---|
 | 추가 | POST | /ideas/{idea_id}/empathy |
 | 삭제 | DELETE | /ideas/{idea_id}/empathy - 보류 |
 | 리스트 | GET | /ideas/{idea_id}/comments |
 
-## 아이디어에 참여할 유저
+## 아이디어에 참여
 |name|method|resource|
 |:---|:---|:---|
 | 추가 | POST | /ideas/{idea_id}/join |
