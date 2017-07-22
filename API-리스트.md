@@ -1,11 +1,11 @@
 # API 리스트
 
 ## 아이디어
+* 추가 - POST /ideas
 * 리스트 - GET /ideas
 * 상세정보 - GET /ideas/{id}
-* 추가 - POST /ideas
-* 삭제 - DELETE /ideas
 * 수정 - PUT /ideas
+* 삭제 - DELETE /ideas
 
 ## 댓글
 * 리스트 - GET /ideas/{id}/comments
