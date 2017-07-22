@@ -19,22 +19,15 @@
 * 삭제 - DELETE /ideas/{id}/empathy/{id}
 
 ## 조인한 유저
-    추가
-        POST /ideas/{id}/join
-    삭제
-        DELETE /ideas/{id}/join
-    리스트
-        GET /ideas/{id}/join
+* 추가 - POST /ideas/{id}/join
+* 리스트 - GET /ideas/{id}/join
+* 삭제 - DELETE /ideas/{id}/join
 
-유저
-    상세정보 - 상세 프로필 
-        GET /users/profiles
-    추가(가입)
-        POST /users
-    수정(정보 수정)
-        PUT /users/profiles
-        
-    유저 활동 이력
-        GET /users/history
+## 유저
+* 추가(가입) - POST /users
+* 로그인 - POST /users/login
+* 상세정보(상세 프로필) - GET /users/profiles
+* 수정(정보 수정) - PUT /users/profiles
+* 유저 활동 이력 - GET /users/history
 
 
