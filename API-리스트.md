@@ -8,22 +8,17 @@
 * 삭제 - DELETE /ideas
 
 ## 댓글
+* 추가 - POST /ideas/{id}/comments
 * 리스트 - GET /ideas/{id}/comments
-  *   추가 
-        POST /ideas/{id}/comments
-  *   삭제 
-        DELETE /ideas/{id}/comments/{id}
-    수정 
-        PUT /ideas/{id}/comments/{id}
+* 수정 - PUT /ideas/{id}/comments/{id}
+* 삭제 - DELETE /ideas/{id}/comments/{id}
 
-아이디어를 공감한 유저
-    추가 
-        POST /ideas/{id}/empathy  
-    삭제
-        DELETE /ideas/{id}/empathy/{id}
-    리스트 - 보류
+## 아이디어를 공감한 유저
+* 추가 - POST /ideas/{id}/empathy  
+* 리스트 - 보류
+* 삭제 - DELETE /ideas/{id}/empathy/{id}
 
-조인한 유저
+## 조인한 유저
     추가
         POST /ideas/{id}/join
     삭제
